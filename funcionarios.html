@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Área da equipe | Mota &amp; Mota</title>
+<link rel="icon" href="img/favicon.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/equipe.css">
+</head>
+<body>
+
+<aside class="lateral">
+  <a class="marca" href="index.html" title="Voltar ao site"><img src="img/simbolo.svg" alt="">Mota &amp; Mota</a>
+  <nav aria-label="Área da equipe">
+    <a href="#painel">Painel</a>
+    <a href="#pastas">Pastas</a>
+    <a href="#conversas">Conversas</a>
+  </nav>
+  <label class="usuario">Usando como <select id="usuario"></select></label>
+</aside>
+
+<div class="conteudo">
+  <p class="aviso"><strong>Protótipo com dados fictícios.</strong> Ainda não há senha e tudo fica salvo só neste navegador. Não coloque informações reais de clientes.
+    <button type="button" id="reiniciar">Restaurar exemplo</button></p>
+
+  <main>
+    <section id="painel" hidden>
+      <div class="cabeca"><h1 id="resumo"></h1><button class="botao" id="nova-entrega">Nova entrega</button></div>
+      <div class="painel-grade">
+        <div id="entregas"></div>
+        <div class="apoio">
+          <h2>Em aberto por pessoa</h2><ul id="carga" class="carga"></ul>
+          <h2>Arquivos recentes</h2><ul id="recentes" class="recentes"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pastas" hidden>
+      <div class="cabeca"><h1>Pastas</h1><button class="botao" id="novo-cliente">Novo cliente</button></div>
+      <label class="busca">Buscar arquivo ou cliente <input type="search" id="busca" placeholder="Ex.: extrato, padaria, 2026-11"></label>
+      <div id="resultado" hidden></div>
+      <div class="colunas" id="navegador">
+        <div><h2>Cliente</h2><ul id="col-cliente"></ul></div>
+        <div><h2>Ano</h2><ul id="col-ano"></ul></div>
+        <div><h2>Pasta</h2><ul id="col-pasta"></ul></div>
+        <div class="arquivos" id="solte">
+          <h2 id="caminho"></h2>
+          <label class="enviar">Adicionar arquivos<input type="file" id="arquivo" multiple></label>
+          <p class="dica">Ou arraste para cá. O nome é padronizado sozinho: mês, cliente, pasta e nome original.</p>
+          <ul id="lista-arquivos"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="conversas" hidden>
+      <div class="cabeca"><h1>Conversas</h1></div>
+      <div class="chat">
+        <ul id="canais"></ul>
+        <div class="sala">
+          <ol id="mensagens" aria-live="polite" tabindex="0" aria-label="Mensagens"></ol>
+          <form id="escrever"><input id="texto" autocomplete="off" maxlength="1000" aria-label="Mensagem" required><button class="botao">Enviar</button></form>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="janela"><form method="dialog"></form></dialog>
+<div id="recado" role="status" hidden></div>
+<script src="js/equipe.js"></script>
+</body>
+</html>

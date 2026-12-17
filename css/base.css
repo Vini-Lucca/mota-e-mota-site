@@ -1,0 +1,34 @@
+/* Cores, fontes e peças usadas nas duas páginas */
+@font-face{font-family:Cinzel;src:url(../fonts/cinzel.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+
+:root{
+  --marinho:#071A2E;       /* fundo principal da marca */
+  --marinho-claro:#0F2C4A;
+  --ouro:#DDA63F;          /* dourado da logo */
+  --ouro-escuro:#80560C;   /* dourado legível sobre fundo claro */
+  --nevoa:#EDF1F6;
+  --branco:#fff;
+  --tinta:#12263D;
+  --tinta-suave:#4A5D73;
+  --linha:#CBD5E0;
+  --titulo:Cinzel,Georgia,serif;
+  --texto:Figtree,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.6 var(--texto);color:var(--tinta);background:var(--nevoa)}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+[hidden]{display:none!important}
+
+.marca{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font:500 1.2rem/1 var(--titulo);color:var(--ouro);white-space:nowrap}
+.marca img{width:1.9rem;height:2.2rem}
+
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;padding:.6rem 1.3rem;border:0;border-radius:4px;background:var(--ouro);color:var(--marinho);font-weight:650;text-decoration:none;cursor:pointer}
+.botao:hover{background:#EBBB5C}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}

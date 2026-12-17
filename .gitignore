@@ -1,0 +1,19 @@
+# Segurança: documentos e senhas nunca vão para o GitHub
+*.pdf
+*.xls
+*.xlsx
+*.csv
+*.xml
+*.doc
+*.docx
+*.ofx
+*.pfx
+*.p12
+*.zip
+.env
+.env.*
+
+# Arquivos do sistema e do editor
+Thumbs.db
+.DS_Store
+.vscode/

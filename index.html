@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mota &amp; Mota Contabilidade e Assessoria</title>
+<meta name="description" content="Contabilidade, imposto de renda e assessoria para pessoas, MEIs e empresas. Fale com a Mota &amp; Mota pelo WhatsApp.">
+<link rel="icon" href="img/favicon.svg">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="largura">
+    <a class="marca" href="index.html"><img src="img/simbolo.svg" alt="">Mota &amp; Mota</a>
+    <nav aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#imposto-de-renda">Documentos do IR</a>
+      <a href="#contato">Contato</a>
+      <a href="funcionarios.html">Área da equipe</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="abertura">
+    <div class="largura">
+      <div>
+        <h1>Duas irmãs, mais de 30 anos de contabilidade</h1>
+        <p>A Mota &amp; Mota cuida do imposto de renda, do MEI e da contabilidade da sua empresa. Chame no WhatsApp e conte o que você precisa.</p>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/5538999974923">Chamar no WhatsApp</a>
+          <a href="#servicos">Ver os serviços</a>
+        </div>
+      </div>
+      <svg class="simbolo" viewBox="90 90 770 890" role="img" aria-label="Símbolo da Mota &amp; Mota: um M em forma de escudo, com uma seta subindo">
+        <path pathLength="1" d="M112 122 450 288 775 128 762 106 840 150 828 240 820 222 450 400 225 292V690L450 828 672 690V462L450 573 285 493V385L450 465 787 298V758L450 958 112 758Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="secao" id="servicos">
+    <div class="largura">
+      <h2>O que fazemos por você</h2>
+      <!-- CONFIRMAR COM O ESCRITÓRIO: ajuste a lista de serviços abaixo -->
+      <ul class="publicos">
+        <li>
+          <h3>Para você</h3>
+          <div>
+            <ul>
+              <li>Declaração do imposto de renda</li>
+              <li>Carnê-leão para autônomos</li>
+              <li>Orientação sobre venda de imóveis e outros bens</li>
+            </ul>
+            <a href="#imposto-de-renda">Conferir os documentos do IR</a>
+          </div>
+        </li>
+        <li>
+          <h3>Para quem é MEI</h3>
+          <div>
+            <ul>
+              <li>Guia mensal do MEI (DAS)</li>
+              <li>Declaração anual do MEI</li>
+              <li>Acompanhamento do limite de faturamento</li>
+            </ul>
+            <a href="https://wa.me/5538999974923?text=Ol%C3%A1!%20Sou%20MEI%20e%20quero%20ajuda%20com%20a%20minha%20empresa.">Falar sobre meu MEI</a>
+          </div>
+        </li>
+        <li>
+          <h3>Para sua empresa</h3>
+          <div>
+            <ul>
+              <li>Contabilidade mensal</li>
+              <li>Impostos e notas fiscais</li>
+              <li>Folha de pagamento</li>
+              <li>Abertura, alteração e encerramento de empresa</li>
+            </ul>
+            <a href="https://wa.me/5538999974923?text=Ol%C3%A1!%20Quero%20falar%20sobre%20a%20contabilidade%20da%20minha%20empresa.">Falar sobre minha empresa</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao ir" id="imposto-de-renda">
+    <div class="largura">
+      <div class="ir-lado">
+        <h2>Separe os documentos do imposto de renda</h2>
+        <p class="intro">Marque o que você já tem em mãos. Nem tudo vale para todo mundo: se algo não se aplica a você, deixe sem marcar.</p>
+        <p class="contagem" id="contagem" aria-live="polite">Nenhum item marcado</p>
+        <progress id="progresso" value="0" max="14" aria-labelledby="contagem"></progress>
+        <a class="botao" id="enviar-lista" href="https://wa.me/5538999974923">Enviar lista pelo WhatsApp</a>
+      </div>
+      <form id="lista-ir"></form>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="largura">
+      <div>
+        <h2>Fale com a gente</h2>
+        <p>Conte o que você precisa e respondemos com os próximos passos.</p>
+      </div>
+      <dl>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5538999974923">(38) 99997-4923</a></dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+5538999677380">(38) 99967-7380</a></dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+5538991745135">(38) 99174-5135</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:motascontabilidade@gmail.com">motascontabilidade@gmail.com</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/motaemota.contabil/">@motaemota.contabil</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <!-- CONFIRMAR COM O ESCRITÓRIO: incluir endereço e número do CRC-MG -->
+  <div class="largura"><span>Mota &amp; Mota Contabilidade e Assessoria</span><a href="funcionarios.html">Área da equipe</a></div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
