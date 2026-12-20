@@ -35,6 +35,6 @@ Baixe o projeto e abra `index.html` no navegador. Não precisa instalar nada.
 - [ ] Testar o protótipo com a equipe
 - [ ] Login de verdade e permissões por pessoa
 - [ ] Pastas e conversas compartilhadas em um servidor
-- [ ] Domínio próprio.
+- [ ] Domínio próprio
 
 Feito por Vinicius Lucca com HTML, CSS e JavaScript.
